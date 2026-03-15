@@ -1,6 +1,6 @@
 <div align="center">
 
-# こんにちは、Hibiki6821 です 👋
+# Hibiki 👋
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Hibiki6821&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/Hibiki6821)
 
